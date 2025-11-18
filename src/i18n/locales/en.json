@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "clients": "Clients",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Transform Your Vision Into Reality",
+      "subtitle": "We deliver innovative solutions that drive growth and excellence in every project",
+      "cta": "Get Started",
+      "learn_more": "Learn More"
+    },
+    "features": {
+      "title": "Why Choose Us",
+      "subtitle": "We combine expertise, innovation, and dedication to deliver exceptional results",
+      "feature1": {
+        "title": "Expert Team",
+        "description": "Industry professionals with years of experience"
+      },
+      "feature2": {
+        "title": "Innovative Solutions",
+        "description": "Cutting-edge technology and creative approaches"
+      },
+      "feature3": {
+        "title": "Quality Assurance",
+        "description": "Rigorous testing and attention to detail"
+      },
+      "feature4": {
+        "title": "24/7 Support",
+        "description": "Always here when you need us"
+      }
+    },
+    "stats": {
+      "projects": "Projects Completed",
+      "clients": "Happy Clients",
+      "experience": "Years Experience",
+      "awards": "Awards Won"
+    },
+    "cta": {
+      "title": "Ready to Start Your Project?",
+      "subtitle": "Let's work together to bring your ideas to life",
+      "button": "Contact Us Today"
+    }
+  },
+  "about": {
+    "hero": "About Us",
+    "subtitle": "Learn about our story, values, and the team behind our success",
+    "story": {
+      "title": "Our Story",
+      "content": "Founded with a vision to transform the industry, we have grown into a leading provider of innovative solutions. Our journey is marked by continuous learning, adaptation, and a commitment to excellence."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To empower businesses through innovative technology and exceptional service, creating lasting value for our clients and communities."
+    },
+    "values": {
+      "title": "Our Values",
+      "value1": {
+        "title": "Excellence",
+        "description": "We strive for the highest quality in everything we do"
+      },
+      "value2": {
+        "title": "Innovation",
+        "description": "We embrace new ideas and cutting-edge solutions"
+      },
+      "value3": {
+        "title": "Integrity",
+        "description": "We conduct business with honesty and transparency"
+      },
+      "value4": {
+        "title": "Collaboration",
+        "description": "We work together to achieve common goals"
+      }
+    }
+  },
+  "services": {
+    "hero": "Our Services",
+    "subtitle": "Comprehensive solutions tailored to your business needs",
+    "service1": {
+      "title": "Consulting",
+      "description": "Strategic guidance to help your business thrive in a competitive landscape"
+    },
+    "service2": {
+      "title": "Development",
+      "description": "Custom software solutions built with the latest technologies"
+    },
+    "service3": {
+      "title": "Design",
+      "description": "Beautiful, user-centered designs that engage and inspire"
+    },
+    "service4": {
+      "title": "Marketing",
+      "description": "Data-driven marketing strategies that deliver measurable results"
+    },
+    "service5": {
+      "title": "Support",
+      "description": "Ongoing maintenance and support to keep your systems running smoothly"
+    },
+    "service6": {
+      "title": "Training",
+      "description": "Comprehensive training programs to empower your team"
+    }
+  },
+  "portfolio": {
+    "hero": "Our Portfolio",
+    "subtitle": "Explore our recent projects and success stories",
+    "filter": {
+      "all": "All",
+      "web": "Web",
+      "mobile": "Mobile",
+      "design": "Design",
+      "branding": "Branding"
+    },
+    "view_project": "View Project"
+  },
+  "clients": {
+    "hero": "Our Clients",
+    "subtitle": "Trusted by leading organizations worldwide",
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "subtitle": "Don't just take our word for it"
+    }
+  },
+  "contact": {
+    "hero": "Contact Us",
+    "subtitle": "Get in touch with us today",
+    "form": {
+      "name": "Your Name",
+      "email": "Your Email",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Message"
+    },
+    "info": {
+      "title": "Contact Information",
+      "address": "123 Business Street, City, Country",
+      "phone": "+1 234 567 8900",
+      "email": "info@athar-co.com",
+      "hours": "Mon - Fri: 9:00 AM - 6:00 PM"
+    }
+  },
+  "footer": {
+    "description": "Leading provider of innovative business solutions",
+    "quick_links": "Quick Links",
+    "follow_us": "Follow Us",
+    "copyright": "© 2025 Athar Company. All rights reserved."
+  }
+}
