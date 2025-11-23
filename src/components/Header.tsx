@@ -62,8 +62,8 @@ const Header = () => {
                 className="relative px-4 py-2 text-sm font-medium transition-colors group"
               >
                 <span className={`relative z-10 transition-colors duration-300 ${location.pathname === link.path
-                    ? 'text-primary'
-                    : 'text-foreground/70 group-hover:text-foreground'
+                  ? 'text-primary'
+                  : 'text-foreground/70 group-hover:text-foreground'
                   }`}>
                   {link.label}
                 </span>
@@ -138,8 +138,8 @@ const Header = () => {
                     to={link.path}
                     onClick={() => setIsOpen(false)}
                     className={`block px-4 py-3 rounded-xl text-lg font-medium transition-all ${location.pathname === link.path
-                        ? 'bg-primary/10 text-primary'
-                        : 'hover:bg-muted text-foreground/80 hover:text-foreground'
+                      ? 'bg-primary/10 text-primary'
+                      : 'hover:bg-muted text-foreground/80 hover:text-foreground'
                       }`}
                   >
                     {link.label}

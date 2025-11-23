@@ -49,7 +49,7 @@ const Home = () => {
 
   return (
     <PageTransition>
-      <div className="relative overflow-hidden">
+      <div className="relative  overflow-hidden">
         {/* Background Blobs */}
         <div className="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 pointer-events-none">
           <div className="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-primary/20 rounded-full blur-[100px] animate-blob" />
@@ -58,7 +58,7 @@ const Home = () => {
         </div>
 
         {/* Hero Section */}
-        <section className="relative min-h-screen flex items-center justify-center pt-20">
+        <section className="relative min-h-screen flex items-center  justify-center pt-20">
           <div className="container mx-auto px-4 relative z-10">
             <div className="text-center max-w-5xl mx-auto">
               <motion.div
@@ -153,11 +153,13 @@ const Home = () => {
                   transition={{ delay: index * 0.1 }}
                 >
                   <Card className="p-8 h-full glass-card hover:shadow-glow transition-all duration-500 hover:-translate-y-2 group border-none">
-                    <div className={`w-14 h-14 rounded-2xl ${feature.bg} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500`}>
-                      <feature.icon className={`h-7 w-7 ${feature.color}`} />
+                    <div className="flex flex-col   ">
+                      <div className={`w-14 h-14 rounded-2xl ${feature.bg} flex items-center  justify-center mb-6 group-hover:scale-110 transition-transform duration-500`}>
+                        <feature.icon className={`h-7 w-7 ${feature.color}`} />
+                      </div>
+                      <h3 className="text-2xl font-bold mb-3">{feature.title}</h3>
+                      <p className="text-muted-foreground leading-relaxed">{feature.description}</p>
                     </div>
-                    <h3 className="text-2xl font-bold mb-3">{feature.title}</h3>
-                    <p className="text-muted-foreground leading-relaxed">{feature.description}</p>
                   </Card>
                 </motion.div>
               ))}
@@ -169,7 +171,7 @@ const Home = () => {
         <section className="py-20 bg-primary/5 relative overflow-hidden">
           <div className="absolute inset-0 bg-grid-pattern opacity-30" />
           <div className="container mx-auto px-4 relative z-10">
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 justify-items-center">
               {stats.map((stat, index) => (
                 <motion.div
                   key={index}
