@@ -16,6 +16,8 @@ import Clients from "./pages/Clients";
 import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 
+import HighTechBackground from "./components/HighTechBackground";
+
 const queryClient = new QueryClient();
 
 const App = () => (
@@ -26,9 +28,11 @@ const App = () => (
           <Toaster />
           <Sonner />
           <BrowserRouter>
-            <div className="flex flex-col min-h-screen">
+            <div className="flex flex-col min-h-screen relative">
+              <HighTechBackground />
+
               <Header />
-              <main className="flex-1">
+              <main className="flex-1 relative z-10">
                 <Routes>
                   <Route path="/" element={<Home />} />
                   <Route path="/about" element={<About />} />

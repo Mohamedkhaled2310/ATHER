@@ -33,15 +33,20 @@ const About = () => {
   return (
     <PageTransition>
       {/* Hero Section */}
-      <section className="pt-32 pb-20">
-        <div className="container mx-auto px-4">
+      <section className="pt-32 pb-20 relative overflow-hidden">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-7xl pointer-events-none">
+          <div className="absolute top-20 left-10 w-72 h-72 bg-primary/10 rounded-full blur-[80px] animate-pulse-slow" />
+          <div className="absolute bottom-20 right-10 w-96 h-96 bg-secondary/10 rounded-full blur-[80px] animate-pulse-slow animation-delay-2000" />
+        </div>
+
+        <div className="container mx-auto px-4 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             className="text-center max-w-3xl mx-auto"
           >
             <h1 className="text-5xl md:text-6xl font-bold mb-6">
-              {t('about.hero')}
+              <span className="text-gradient">{t('about.hero')}</span>
             </h1>
             <p className="text-xl text-muted-foreground">
               {t('about.subtitle')}
@@ -51,7 +56,7 @@ const About = () => {
       </section>
 
       {/* Story Section */}
-      <section className="py-20 bg-muted/30">
+      <section className="py-20 bg-muted/30 relative">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <motion.div
@@ -68,9 +73,14 @@ const About = () => {
               initial={{ opacity: 0, x: 30 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
-              className="relative h-96 rounded-2xl overflow-hidden"
+              className="relative h-96 rounded-2xl overflow-hidden shadow-2xl"
             >
-              <div className="absolute inset-0 hero-gradient opacity-20" />
+              <div className="absolute inset-0 bg-gradient-to-br from-primary via-purple-500 to-secondary opacity-20" />
+              <div className="absolute inset-0 flex items-center justify-center">
+                <div className="w-32 h-32 bg-white/10 backdrop-blur-xl rounded-full flex items-center justify-center border border-white/20">
+                  <Target className="w-12 h-12 text-white" />
+                </div>
+              </div>
             </motion.div>
           </div>
         </div>
@@ -114,11 +124,11 @@ const About = () => {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
               >
-                <Card className="p-6 h-full text-center hover:shadow-custom-lg transition-all duration-300">
-                  <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                <Card className="p-8 h-full text-center glass-card hover:shadow-glow transition-all duration-300 hover:-translate-y-1 border-none">
+                  <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                     <value.icon className="h-8 w-8 text-primary" />
                   </div>
-                  <h3 className="text-xl font-semibold mb-2">{value.title}</h3>
+                  <h3 className="text-xl font-bold mb-3">{value.title}</h3>
                   <p className="text-muted-foreground">{value.description}</p>
                 </Card>
               </motion.div>
