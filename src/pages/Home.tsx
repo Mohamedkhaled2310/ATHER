@@ -11,14 +11,14 @@ const Home = () => {
 
   const features = [
     {
-      icon: Users,
+      icon: Sparkles,
       title: t('home.features.feature1.title'),
       description: t('home.features.feature1.description'),
       color: "text-blue-500",
       bg: "bg-blue-500/10"
     },
     {
-      icon: Award,
+      icon: Zap,
       title: t('home.features.feature2.title'),
       description: t('home.features.feature2.description'),
       color: "text-purple-500",
@@ -32,7 +32,7 @@ const Home = () => {
       bg: "bg-green-500/10"
     },
     {
-      icon: Clock,
+      icon: Star,
       title: t('home.features.feature4.title'),
       description: t('home.features.feature4.description'),
       color: "text-orange-500",

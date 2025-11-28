@@ -9,145 +9,145 @@
   },
   "home": {
     "hero": {
-      "title": "Transform Your Vision Into Reality",
-      "subtitle": "We deliver innovative solutions that drive growth and excellence in every project",
-      "cta": "Get Started",
+      "title": "Every Idea Deserves to Leave a Mark",
+      "subtitle": "We create integrated digital solutions that help brands appear, grow, and achieve tangible results",
+      "cta": "Start Your Journey",
       "learn_more": "Learn More"
     },
     "features": {
-      "title": "Why Choose Us",
-      "subtitle": "We combine expertise, innovation, and dedication to deliver exceptional results",
+      "title": "Why Athar?",
+      "subtitle": "Combining technical strength and marketing impact to make a difference",
       "feature1": {
-        "title": "Expert Team",
-        "description": "Industry professionals with years of experience"
+        "title": "Limitless Creativity",
+        "description": "We believe a strong idea is the beginning of every success"
       },
       "feature2": {
-        "title": "Innovative Solutions",
-        "description": "Cutting-edge technology and creative approaches"
+        "title": "True Integration",
+        "description": "Creating the right equation between marketing and technology"
       },
       "feature3": {
-        "title": "Quality Assurance",
-        "description": "Rigorous testing and attention to detail"
+        "title": "Total Commitment",
+        "description": "Real success starts with respecting time and quality"
       },
       "feature4": {
-        "title": "24/7 Support",
-        "description": "Always here when you need us"
+        "title": "Lasting Impact",
+        "description": "Every project we work on must leave a real mark"
       }
     },
     "stats": {
-      "projects": "Projects Completed",
+      "projects": "Successful Projects",
       "clients": "Happy Clients",
       "experience": "Years Experience",
-      "awards": "Awards Won"
+      "awards": "Awards & Recognition"
     },
     "cta": {
-      "title": "Ready to Start Your Project?",
-      "subtitle": "Let's work together to bring your ideas to life",
-      "button": "Contact Us Today"
+      "title": "Ready to Leave a Mark?",
+      "subtitle": "Let's turn your ideas into a tangible digital reality",
+      "button": "Contact Us Now"
     }
   },
   "about": {
-    "hero": "About Us",
-    "subtitle": "Learn about our story, values, and the team behind our success",
+    "hero": "About Athar",
+    "subtitle": "We don't just market... nor do we code just for code... We build a strong digital presence",
     "story": {
       "title": "Our Story",
-      "content": "Founded with a vision to transform the industry, we have grown into a leading provider of innovative solutions. Our journey is marked by continuous learning, adaptation, and a commitment to excellence."
+      "content": "Athar is an integrated digital marketing and programming company, founded with a clear vision: Every idea deserves to leave a mark. By combining technical creativity with marketing thinking, we create integrated digital solutions that help companies and brands appear, grow, and achieve tangible results."
     },
     "mission": {
       "title": "Our Mission",
-      "content": "To empower businesses through innovative technology and exceptional service, creating lasting value for our clients and communities."
+      "content": "To turn our clients' ideas into successful digital reality through smart marketing services and professional programming that help them achieve their goals with innovative methods and scalable metrics."
     },
     "values": {
       "title": "Our Values",
       "value1": {
-        "title": "Excellence",
-        "description": "We strive for the highest quality in everything we do"
+        "title": "Creativity",
+        "description": "We believe that a strong idea is the beginning of every success"
       },
       "value2": {
-        "title": "Innovation",
-        "description": "We embrace new ideas and cutting-edge solutions"
+        "title": "Integration",
+        "description": "Between marketing and technology, we create the right equation"
       },
       "value3": {
-        "title": "Integrity",
-        "description": "We conduct business with honesty and transparency"
+        "title": "Commitment",
+        "description": "Real success starts with respecting time and quality"
       },
       "value4": {
-        "title": "Collaboration",
-        "description": "We work together to achieve common goals"
+        "title": "Impact",
+        "description": "Every project we work on must leave a real mark"
       }
     }
   },
   "services": {
     "hero": "Our Services",
-    "subtitle": "Comprehensive solutions tailored to your business needs",
+    "subtitle": "Integrated solutions in Digital Marketing and Programming",
     "service1": {
-      "title": "Consulting",
-      "description": "Strategic guidance to help your business thrive in a competitive landscape"
+      "title": "Digital Marketing",
+      "description": "Ads management, content creation, and data analysis to ensure the best results"
     },
     "service2": {
-      "title": "Development",
-      "description": "Custom software solutions built with the latest technologies"
+      "title": "Web & Mobile Development",
+      "description": "Professional website and mobile app development meeting your business needs"
     },
     "service3": {
-      "title": "Design",
-      "description": "Beautiful, user-centered designs that engage and inspire"
+      "title": "Design & Branding",
+      "description": "Graphic design, photography, and videography reflecting your brand identity"
     },
     "service4": {
-      "title": "Marketing",
-      "description": "Data-driven marketing strategies that deliver measurable results"
+      "title": "UI/UX Design",
+      "description": "Modern and user-friendly user interface and experience design"
     },
     "service5": {
-      "title": "Support",
-      "description": "Ongoing maintenance and support to keep your systems running smoothly"
+      "title": "Custom Software Solutions",
+      "description": "Building custom systems, system integration, and efficient database management"
     },
     "service6": {
-      "title": "Training",
-      "description": "Comprehensive training programs to empower your team"
+      "title": "Media Production",
+      "description": "Voice over and video production services to enhance your digital content"
     }
   },
   "portfolio": {
     "hero": "Our Portfolio",
-    "subtitle": "Explore our recent projects and success stories",
+    "subtitle": "Projects that left a real mark",
     "filter": {
       "all": "All",
-      "web": "Web",
-      "mobile": "Mobile",
+      "web": "Development",
+      "mobile": "Apps",
       "design": "Design",
-      "branding": "Branding"
+      "branding": "Marketing"
     },
     "view_project": "View Project"
   },
   "clients": {
-    "hero": "Our Clients",
-    "subtitle": "Trusted by leading organizations worldwide",
+    "hero": "Success Partners",
+    "subtitle": "We cherish our clients' trust and grow with their success",
     "testimonials": {
-      "title": "What Our Clients Say",
-      "subtitle": "Don't just take our word for it"
+      "title": "What They Say",
+      "subtitle": "Success stories we are proud of"
     }
   },
   "contact": {
     "hero": "Contact Us",
-    "subtitle": "Get in touch with us today",
+    "subtitle": "Start your success journey with Athar",
     "form": {
-      "name": "Your Name",
-      "email": "Your Email",
+      "name": "Name",
+      "email": "Email",
       "phone": "Phone Number",
       "subject": "Subject",
       "message": "Message",
-      "submit": "Send Message"
+      "submit": "Send"
     },
     "info": {
-      "title": "Contact Information",
-      "address": "123 Business Street, City, Country",
-      "phone": "+1 234 567 8900",
-      "email": "info@athar-co.com",
-      "hours": "Mon - Fri: 9:00 AM - 6:00 PM"
+      "title": "Contact Info",
+      "address": "Headquarters",
+      "phone": "+20 123 456 7890",
+      "email": "info@athar.com",
+      "hours": "Sun - Thu: 9:00 AM - 5:00 PM"
     }
   },
   "footer": {
-    "description": "Leading provider of innovative business solutions",
+    "description": "Athar - Where every idea leaves its mark",
     "quick_links": "Quick Links",
     "follow_us": "Follow Us",
-    "copyright": "© 2025 Athar Company. All rights reserved."
+    "copyright": "© 2025 Athar. All rights reserved."
   }
 }

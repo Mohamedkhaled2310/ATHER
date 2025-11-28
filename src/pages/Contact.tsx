@@ -1,3 +1,5 @@
+import { useRef, useState } from 'react';
+import emailjs from '@emailjs/browser';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
@@ -30,9 +32,46 @@ const Contact = () => {
     },
   ];
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const form = useRef<HTMLFormElement>(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success('Message sent successfully!');
+    setIsSubmitting(true);
+
+    // NOTE: You need to replace these with your actual EmailJS credentials
+    // 1. Sign up at https://www.emailjs.com/
+    // 2. Create a new Email Service (select Gmail) -> Get SERVICE_ID
+    // 3. Create a new Email Template -> Get TEMPLATE_ID
+    // 4. Go to Account > API Keys -> Get PUBLIC_KEY
+
+    const SERVICE_ID = 'YOUR_SERVICE_ID';
+    const TEMPLATE_ID = 'YOUR_TEMPLATE_ID';
+    const PUBLIC_KEY = 'YOUR_PUBLIC_KEY';
+
+    if (SERVICE_ID === 'YOUR_SERVICE_ID') {
+      toast.error('Please configure EmailJS credentials in src/pages/Contact.tsx');
+      setIsSubmitting(false);
+      return;
+    }
+
+    try {
+      if (form.current) {
+        await emailjs.sendForm(
+          SERVICE_ID,
+          TEMPLATE_ID,
+          form.current,
+          PUBLIC_KEY
+        );
+        toast.success(t('contact.form.success') || 'Message sent successfully!');
+        form.current.reset();
+      }
+    } catch (error) {
+      console.error('FAILED...', error);
+      toast.error(t('contact.form.error') || 'Failed to send message. Please try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -66,40 +105,50 @@ const Contact = () => {
               viewport={{ once: true }}
             >
               <Card className="p-8">
-                <form onSubmit={handleSubmit} className="space-y-6">
+                <form ref={form} onSubmit={handleSubmit} className="space-y-6">
                   <div>
                     <Input
+                      name="user_name"
                       placeholder={t('contact.form.name')}
                       required
+                      disabled={isSubmitting}
                     />
                   </div>
                   <div>
                     <Input
                       type="email"
+                      name="user_email"
                       placeholder={t('contact.form.email')}
                       required
+                      disabled={isSubmitting}
                     />
                   </div>
                   <div>
                     <Input
+                      name="user_phone"
                       placeholder={t('contact.form.phone')}
+                      disabled={isSubmitting}
                     />
                   </div>
                   <div>
                     <Input
+                      name="subject"
                       placeholder={t('contact.form.subject')}
                       required
+                      disabled={isSubmitting}
                     />
                   </div>
                   <div>
                     <Textarea
+                      name="message"
                       placeholder={t('contact.form.message')}
                       rows={6}
                       required
+                      disabled={isSubmitting}
                     />
                   </div>
-                  <Button type="submit" className="w-full" size="lg">
-                    {t('contact.form.submit')}
+                  <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+                    {isSubmitting ? 'Sending...' : t('contact.form.submit')}
                   </Button>
                 </form>
               </Card>

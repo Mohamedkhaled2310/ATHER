@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
-import { Briefcase, Code, Palette, TrendingUp, HeadphonesIcon, GraduationCap } from 'lucide-react';
+import { Megaphone, Code, Palette, Layout, Database, Video } from 'lucide-react';
 import { Card } from '@/components/ui/card';
 import PageTransition from '@/components/PageTransition';
 
@@ -9,7 +9,7 @@ const Services = () => {
 
   const services = [
     {
-      icon: Briefcase,
+      icon: Megaphone,
       title: t('services.service1.title'),
       description: t('services.service1.description'),
     },
@@ -24,17 +24,17 @@ const Services = () => {
       description: t('services.service3.description'),
     },
     {
-      icon: TrendingUp,
+      icon: Layout,
       title: t('services.service4.title'),
       description: t('services.service4.description'),
     },
     {
-      icon: HeadphonesIcon,
+      icon: Database,
       title: t('services.service5.title'),
       description: t('services.service5.description'),
     },
     {
-      icon: GraduationCap,
+      icon: Video,
       title: t('services.service6.title'),
       description: t('services.service6.description'),
     },
