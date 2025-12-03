@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "portfolio": "Portfolio",
+    "clients": "Clients",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "title": "Every Idea Deserves to Leave a Mark",
+      "subtitle": "We create integrated digital solutions that help brands appear, grow, and achieve tangible results",
+      "cta": "Start Your Journey",
+      "learn_more": "Learn More"
+    },
+    "features": {
+      "title": "Why Athar?",
+      "subtitle": "Combining technical strength and marketing impact to make a difference",
+      "feature1": {
+        "title": "Limitless Creativity",
+        "description": "We believe a strong idea is the beginning of every success"
+      },
+      "feature2": {
+        "title": "True Integration",
+        "description": "Creating the right equation between marketing and technology"
+      },
+      "feature3": {
+        "title": "Total Commitment",
+        "description": "Real success starts with respecting time and quality"
+      },
+      "feature4": {
+        "title": "Lasting Impact",
+        "description": "Every project we work on must leave a real mark"
+      }
+    },
+    "stats": {
+      "projects": "Successful Projects",
+      "clients": "Happy Clients",
+      "experience": "Years Experience",
+      "awards": "Awards & Recognition"
+    },
+    "cta": {
+      "title": "Ready to Leave a Mark?",
+      "subtitle": "Let's turn your ideas into a tangible digital reality",
+      "button": "Contact Us Now"
+    }
+  },
+  "about": {
+    "hero": "About Athar",
+    "subtitle": "We don't just market... nor do we code just for code... We build a strong digital presence",
+    "story": {
+      "title": "Our Story",
+      "content": "Athar is an integrated digital marketing and programming company, founded with a clear vision: Every idea deserves to leave a mark. By combining technical creativity with marketing thinking, we create integrated digital solutions that help companies and brands appear, grow, and achieve tangible results."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "content": "To turn our clients' ideas into successful digital reality through smart marketing services and professional programming that help them achieve their goals with innovative methods and scalable metrics."
+    },
+    "values": {
+      "title": "Our Values",
+      "value1": {
+        "title": "Creativity",
+        "description": "We believe that a strong idea is the beginning of every success"
+      },
+      "value2": {
+        "title": "Integration",
+        "description": "Between marketing and technology, we create the right equation"
+      },
+      "value3": {
+        "title": "Commitment",
+        "description": "Real success starts with respecting time and quality"
+      },
+      "value4": {
+        "title": "Impact",
+        "description": "Every project we work on must leave a real mark"
+      }
+    }
+  },
+  "services": {
+    "hero": "Our Services",
+    "subtitle": "Integrated solutions in Digital Marketing and Programming",
+    "service1": {
+      "title": "Digital Marketing",
+      "description": "Ads management, content creation, and data analysis to ensure the best results"
+    },
+    "service2": {
+      "title": "Web & Mobile Development",
+      "description": "Professional website and mobile app development meeting your business needs"
+    },
+    "service3": {
+      "title": "Design & Branding",
+      "description": "Graphic design, photography, and videography reflecting your brand identity"
+    },
+    "service4": {
+      "title": "UI/UX Design",
+      "description": "Modern and user-friendly user interface and experience design"
+    },
+    "service5": {
+      "title": "Custom Software Solutions",
+      "description": "Building custom systems, system integration, and efficient database management"
+    },
+    "service6": {
+      "title": "Media Production",
+      "description": "Voice over and video production services to enhance your digital content"
+    }
+  },
+  "portfolio": {
+    "hero": "Our Portfolio",
+    "subtitle": "Projects that left a real mark",
+    "filter": {
+      "all": "All",
+      "web": "Development",
+      "mobile": "Apps",
+      "design": "Design",
+      "branding": "Marketing"
+    },
+    "view_project": "View Project"
+  },
+  "clients": {
+    "hero": "Success Partners",
+    "subtitle": "We cherish our clients' trust and grow with their success",
+    "testimonials": {
+      "title": "What They Say",
+      "subtitle": "Success stories we are proud of"
+    }
+  },
+  "contact": {
+    "hero": "Contact Us",
+    "subtitle": "Start your success journey with Athar",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send"
+    },
+    "info": {
+      "title": "Contact Info",
+      "address": "Maadi-Cairo",
+      "phone": "+20 123 456 7890",
+      "email": "info@athar.com",
+      "hours": "Sun - Thu: 9:00 AM - 5:00 PM"
+    }
+  },
+  "footer": {
+    "description": "Athar - Where every idea leaves its mark",
+    "quick_links": "Quick Links",
+    "follow_us": "Follow Us",
+    "copyright": "© 2025 Athar. All rights reserved."
+  }
+}
